@@ -1,17 +1,31 @@
 class Solution {
 public:
     int maxProfit(vector<int>& prices) {
-        //brute force
         int n = prices.size();
-        int minPrice = INT_MAX;
-        int maxProfit = INT_MIN;
-        
-        for(int i=0;i<n;i++){
-            minPrice=min(minPrice,prices[i]);
-            maxProfit= max(maxProfit,prices[i] - minPrice);
+
+        vector<int> prefix(n);
+        vector<int> suffix(n);
+
+        prefix[0] = prices[0];
+
+        // Prefix minimum
+        for(int i = 1; i < n; i++) {
+            prefix[i] = min(prefix[i-1], prices[i]);
         }
 
-        
-        return maxProfit;
+        suffix[n-1] = prices[n-1];
+
+        // Suffix maximum
+        for(int i = n-2; i >= 0; i--) {
+            suffix[i] = max(suffix[i+1], prices[i]);
+        }
+
+        int maxi = 0;
+
+        for(int i = 0; i < n-1; i++) {
+            maxi = max(maxi, suffix[i+1] - prefix[i]);
+        }
+
+        return maxi;
     }
 };
