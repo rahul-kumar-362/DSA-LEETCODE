@@ -3,28 +3,32 @@ public:
     vector<vector<int>> merge(vector<vector<int>>& intervals) {
         int n = intervals.size();
 
-        if(n==1)return intervals;
+        sort(intervals.begin(), intervals.end());
 
-        sort(intervals.begin(),intervals.end());
-        //pichla leke chalo
-        int lf = intervals[0][0];
-        int ls = intervals[0][1];
+        vector<vector<int>> ans;
 
-        vector<vector<int>>ans;
+        for(int i = 0; i < n; i++){
 
-        for(int i = 1; i < n ;i++){
-            int fir = intervals[i][0];
-            int sec = intervals[i][1];
+            int start = intervals[i][0];
+            int end = intervals[i][1];
 
-            if(ls>=fir)ls = max(ls,sec);//samjhe...
-            else{
-                ans.push_back({lf,ls});
-                lf = fir;
-                ls = sec;//UPDATE THE VALUES
+            // Skip already merged intervals
+            if(!ans.empty() && end <= ans.back()[1])
+                continue;
+
+            for(int j = i+1; j < n; j++){
+
+                if(intervals[j][0] <= end){
+                    end = max(end, intervals[j][1]);
+                }
+                else{
+                    break;//WAHI ruk jayenge...sorted mai aage nahi jayenge
+                }
             }
 
+            ans.push_back({start, end});
         }
-        ans.push_back({lf,ls});
+
         return ans;
     }
 };
