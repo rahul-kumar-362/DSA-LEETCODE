@@ -1,26 +1,26 @@
 class Solution {
 public:
-
-    //MOST OPTIMAL O(N) - GREEDY APPROACH SOLUTION ....
-    int jump(vector<int>& nums) {
+    int solve(int i, vector<int>& nums, vector<int>& dp) {
         int n = nums.size();
-        if(n==1)return 0;
-        int jumps = 1;//KYUKI 1 JUMP ALREADY LE CHUKE HAI...
-        int L = 1;
-        int R = nums[0];
-        int temp=0;
 
-        while(R<n-1){
-            while(L<=R){  
-                temp = max(temp,L+nums[L]);
-                L++;
-            }
-         
-            L=R+1;
-            //R=nums[R];//aage
-            R = temp;
-        jumps++; 
+        if (i >= n - 1)
+            return 0;  // no more jumps needed
+
+        if (dp[i] != -1)
+            return dp[i];
+
+        int minimum = INT_MAX / 2;
+
+        for (int jump = 1; jump <= nums[i]; jump++) {
+            int remaining = solve(i + jump, nums, dp);
+            minimum = min(minimum, 1 + remaining);
         }
-        return jumps;
+
+        return dp[i] = minimum;
+    }
+
+    int jump(vector<int>& nums) {
+        vector<int> dp(nums.size(), -1);
+        return solve(0, nums, dp);
     }
 };
