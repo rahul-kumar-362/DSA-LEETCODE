@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0054-spiral-matrix/) | Medium |
+| [0055-jump-game](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0057-insert-interval/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -457,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0045-jump-game-ii/) | Medium |
+| [0055-jump-game](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0055-jump-game/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rahul-kumar-362/DSA-LEETCODE/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
