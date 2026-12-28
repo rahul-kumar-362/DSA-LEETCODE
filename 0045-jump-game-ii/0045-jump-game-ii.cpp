@@ -9,7 +9,7 @@ public:
         if (dp[i] != -1)
             return dp[i];
 
-        int minimum = INT_MAX / 2;
+        int minimum = INT_MAX-1;
 
         for (int jump = 1; jump <= nums[i]; jump++) {
             int remaining = solve(i + jump, nums, dp);
