@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int candy(vector<int>& ratings) {
+    int candy(vector<int>& ratings) {//2 ARRAYS KO BACHAKAR
         int n = ratings.size();
         vector<int> candies(n, 1);
 
